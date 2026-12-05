@@ -1,6 +1,6 @@
 /* 리플룬 서비스 워커 — 항상 새 버전을 먼저 받고, 인터넷이 안 될 때만 저장본을 보여줌 */
-const CACHE = 'riplune-v4';
-const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon/favicon.svg', 'icon/icon-512.png'];
+const CACHE = 'riplune-v5';
+const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'favicon.svg', 'icon-512.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
