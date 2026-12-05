@@ -7,8 +7,8 @@
 <meta property="og:title" content="리플룬 Riplune — 모두가 함께 키우는 단 하나의 생명체">
 <meta property="og:description" content="오늘의 모습은 어제 우리가 함께 정했어요. 지금 보러 오세요.">
 <title>Riplune 리플룬</title>
-<link rel="icon" type="image/svg+xml" href="icon/favicon.svg">
-<link rel="apple-touch-icon" href="icon/icon-512.png">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="icon-512.png">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#050812" id="themeColor">
 <script>
@@ -1088,6 +1088,8 @@ const CONFIG={
   SUPABASE_ANON_KEY:"sb_publishable_rqzU0ydLOx4qDY8aIiPqvA_hmIf6xAP"  // Supabase 대시보드의 anon public 키
 };
 const ONLINE=!!(CONFIG.SUPABASE_URL&&CONFIG.SUPABASE_ANON_KEY);
+// 서버에 연결되면 '실험 버전' 안내는 숨김
+if(ONLINE)document.querySelectorAll('.exp').forEach(e=>e.style.display='none');
 
 /* ===== 공통 ===== */
 const $=id=>document.getElementById(id);
@@ -2130,7 +2132,7 @@ function sndSave(){try{localStorage.setItem('crt_sound',JSON.stringify(SND))}cat
 function isXmas(){return XM.on||XM.live;}
 let BGM=null, AC=null, MASTER=null, VERB=null, audioOn=false, lastPetSnd=0;
 function bgmEl(){
-  const xm=isXmas(), src=xm?'sound/bgm-xmas.mp3':'sound/bgm-night.mp3';
+  const xm=isXmas(), src=xm?'bgm-xmas.mp3':'bgm-night.mp3';
   if(BGM&&BGM.dataset.src===src)return BGM;
   if(BGM){BGM.pause();BGM.removeAttribute('src');BGM.load();}
   BGM=new Audio(src);BGM.dataset.src=src;BGM.loop=true;BGM.preload='none';
