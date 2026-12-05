@@ -3,10 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-<meta name="description" content="리플룬 Riplune — 세상에 단 하나뿐인 빛의 생명체 윤슬을 모두가 함께 키워요.">
-<meta property="og:title" content="리플룬 Riplune — 모두가 함께 키우는 단 하나의 생명체">
+<meta name="description" content="리플룬(Riplune)은 이곳에 오는 모두가 빛으로 된 아이 하나를 함께 키우는 웹 앱이에요. 매일 먹이를 주고, 하루 한 번 투표로 아이의 모습을 정해요. 가입 없이도 바로 시작할 수 있어요.">
+<link rel="canonical" href="https://riplune.github.io/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="리플룬 Riplune">
+<meta property="og:url" content="https://riplune.github.io/">
+<meta property="og:title" content="리플룬 Riplune - 모두가 함께 키우는 빛의 생명체">
 <meta property="og:description" content="오늘의 모습은 어제 우리가 함께 정했어요. 지금 보러 오세요.">
-<title>Riplune 리플룬</title>
+<meta property="og:image" content="https://riplune.github.io/icon-512.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"리플룬","alternateName":"Riplune","url":"https://riplune.github.io/","applicationCategory":"GameApplication","operatingSystem":"Web","inLanguage":"ko","description":"모두가 함께 키우는 빛의 생명체. 매일 먹이를 주고 투표로 모습을 정해요.","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}</script>
+<title>리플룬 Riplune - 모두가 함께 키우는 빛의 생명체</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="apple-touch-icon" href="icon-512.png">
 <link rel="manifest" href="manifest.webmanifest">
@@ -2132,15 +2141,12 @@ function sndSave(){try{localStorage.setItem('crt_sound',JSON.stringify(SND))}cat
 function isXmas(){return XM.on||XM.live;}
 let BGM=null, AC=null, MASTER=null, VERB=null, audioOn=false, lastPetSnd=0;
 function bgmEl(){
-  const xm=isXmas(), src=xm?'bgm-xmas.mp3':'bgm-night.mp3';
+  const xm=isXmas(), src=xm?'bgm-xmas.mp3':'bgm-night.mp3?v=2';
   if(BGM&&BGM.dataset.src===src)return BGM;
   if(BGM){BGM.pause();BGM.removeAttribute('src');BGM.load();}
   BGM=new Audio(src);BGM.dataset.src=src;BGM.loop=true;BGM.preload='none';
   BGM.volume=xm?.12:.2; // 뒤에서 은은하게 (크리스마스 곡이 원래 더 커서 더 낮춤)
-  // 밤 음악은 0.5배속 (음 높이는 그대로)
-  BGM.defaultPlaybackRate=BGM.playbackRate=xm?1:.5;
-  BGM.preservesPitch=BGM.mozPreservesPitch=BGM.webkitPreservesPitch=true;
-  BGM.addEventListener('play',()=>{if(!xm)BGM.playbackRate=.5;});
+  // 밤 음악은 파일 자체를 미리 0.5배속으로 만들어 둠 (브라우저에서 늦추면 소리가 깨짐)
   return BGM;
 }
 function bgmSync(){
