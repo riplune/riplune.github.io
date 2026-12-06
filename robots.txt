@@ -1,4 +1,15 @@
 User-agent: *
 Allow: /
 
+# 네이버 검색 로봇(Yeti)도 같은 규칙으로 허용한다는 것을 분명히 적어 둡니다.
+User-agent: Yeti
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+# · Allow: /  → 모든 페이지 수집 허용 (검색에 나오게)
+# · 소유 확인 파일(google8db4…, naver4716…)은 지우지 마세요. 검색엔진 확인에 쓰입니다.
+# · 굳이 수집을 막을 필요가 없어서 Disallow 는 넣지 않았습니다.
+
 Sitemap: https://riplune.github.io/sitemap.xml

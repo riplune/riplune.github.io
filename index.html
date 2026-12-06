@@ -2,24 +2,42 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="리플룬(Riplune)은 이곳에 오는 모두가 빛으로 된 아이 하나를 함께 키우는 웹 앱이에요. 매일 먹이를 주고, 하루 한 번 투표로 아이의 모습을 정해요. 가입 없이도 바로 시작할 수 있어요.">
+<meta name="color-scheme" content="dark light">
+<meta name="format-detection" content="telephone=no">
 <link rel="canonical" href="https://riplune.github.io/">
-<meta name="robots" content="index,follow">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="naver-site-verification" content="4716cc3e6d318c2504f1ce43e084590b">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="리플룬 Riplune">
 <meta property="og:url" content="https://riplune.github.io/">
 <meta property="og:title" content="리플룬 Riplune - 모두가 함께 키우는 빛의 생명체">
 <meta property="og:description" content="오늘의 모습은 어제 우리가 함께 정했어요. 지금 보러 오세요.">
-<meta property="og:image" content="https://riplune.github.io/icon-512.png">
+<meta property="og:image" content="https://riplune.github.io/og-cover.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="어두운 남색 밤하늘에 떠 있는, 빛으로 된 작은 생명체 리플룬">
 <meta property="og:locale" content="ko_KR">
-<meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"리플룬","alternateName":"Riplune","url":"https://riplune.github.io/","applicationCategory":"GameApplication","operatingSystem":"Web","inLanguage":"ko","description":"모두가 함께 키우는 빛의 생명체. 매일 먹이를 주고 투표로 모습을 정해요.","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}</script>
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="리플룬 Riplune - 모두가 함께 키우는 빛의 생명체">
+<meta name="twitter:description" content="오늘의 모습은 어제 우리가 함께 정했어요. 지금 보러 오세요.">
+<meta name="twitter:image" content="https://riplune.github.io/og-cover.png">
+<meta name="twitter:image:alt" content="빛으로 된 작은 생명체 리플룬">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="리플룬">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://riplune.github.io/#website","url":"https://riplune.github.io/","name":"리플룬 Riplune","alternateName":"Riplune","inLanguage":"ko","description":"모두가 함께 키우는 빛의 생명체. 매일 먹이를 주고 투표로 모습을 정해요.","publisher":{"@id":"https://riplune.github.io/#org"}},{"@type":"Organization","@id":"https://riplune.github.io/#org","name":"리플룬 Riplune","url":"https://riplune.github.io/","logo":{"@type":"ImageObject","url":"https://riplune.github.io/icon-512.png","width":512,"height":512}},{"@type":"WebApplication","@id":"https://riplune.github.io/#app","name":"리플룬","alternateName":"Riplune","url":"https://riplune.github.io/","applicationCategory":"GameApplication","operatingSystem":"Web","browserRequirements":"자바스크립트가 필요합니다","inLanguage":"ko","isAccessibleForFree":true,"description":"모두가 함께 키우는 빛의 생명체. 매일 먹이를 주고 투표로 모습을 정해요.","screenshot":"https://riplune.github.io/og-cover.png","image":"https://riplune.github.io/og-cover.png","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}]}</script>
 <title>리플룬 Riplune - 모두가 함께 키우는 빛의 생명체</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
-<link rel="apple-touch-icon" href="icon-512.png">
+<link rel="apple-touch-icon" href="apple-touch-icon-180.png">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#050812" id="themeColor">
+<link rel="preconnect" href="https://hnfvxatpdubxqziqmscx.supabase.co" crossorigin>
+<link rel="preconnect" href="https://api.open-meteo.com" crossorigin>
+<link rel="dns-prefetch" href="https://hnfvxatpdubxqziqmscx.supabase.co">
 <script>
 /* ===== 개인정보 보호책임자 연락처 =====
    아래 따옴표 '' 사이에 연락받을 이메일 주소를 적고 저장하세요. 예: 'someone@example.com'
@@ -30,6 +48,7 @@ const PRIVACY_CONTACT_EMAIL = '';
 try{if(localStorage.getItem('crt_theme')==='light'){document.documentElement.classList.add('light');
   document.getElementById('themeColor').setAttribute('content','#eef2fa');}}catch(e){}</script>
 <style>
+  .sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}
   :root{
     --bg0:#050812; --bg1:#0a1026;
     --ink:#e6edff; --dim:#8fa0c8; --faint:#7888b3;
@@ -591,6 +610,9 @@ try{if(localStorage.getItem('crt_theme')==='light'){document.documentElement.cla
 </style>
 </head>
 <body>
+<h1 class="sr-only">리플룬 Riplune — 모두가 함께 키우는 빛의 생명체</h1>
+<p class="sr-only">리플룬(Riplune)은 이곳에 오는 모든 사람이 빛으로 된 아이 하나를 함께 키우는 무료 웹 앱입니다. 가입하지 않아도 바로 시작할 수 있고, 매일 먹이를 주고 하루 한 번 투표로 아이의 오늘 모습을 정합니다. 아이는 매일 밤 12시(한국 시간)에 조금씩 자라고, 아이의 하늘은 서울의 실제 날씨를 따라갑니다.</p>
+<noscript><p style="position:fixed;inset:0;display:flex;align-items:center;justify-content:center;padding:24px;text-align:center;color:#e6edff;background:#050812;font-size:15px;line-height:1.7">리플룬은 자바스크립트가 켜져 있어야 움직여요. 브라우저 설정에서 자바스크립트를 켠 뒤 새로고침해 주세요.</p></noscript>
 <canvas id="c"></canvas>
 
 <div class="top">

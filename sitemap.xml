@@ -1,7 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://riplune.github.io/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <!-- index.html 을 고칠 때마다 이 날짜를 그날로 바꿔 주세요 -->
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://riplune.github.io/og-cover.png</image:loc>
+      <image:title>리플룬 Riplune - 모두가 함께 키우는 빛의 생명체</image:title>
+    </image:image>
   </url>
 </urlset>
