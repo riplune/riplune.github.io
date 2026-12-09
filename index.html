@@ -2163,7 +2163,7 @@ function sndSave(){try{localStorage.setItem('crt_sound',JSON.stringify(SND))}cat
 function isXmas(){return XM.on||XM.live;}
 let BGM=null, AC=null, MASTER=null, VERB=null, audioOn=false, lastPetSnd=0;
 function bgmEl(){
-  const xm=isXmas(), src=xm?'bgm-xmas.mp3':'bgm-night.mp3?v=2';
+  const xm=isXmas(), src=xm?'bgm-xmas.mp3':'bgm-night.mp3?v=3';
   if(BGM&&BGM.dataset.src===src)return BGM;
   if(BGM){BGM.pause();BGM.removeAttribute('src');BGM.load();}
   BGM=new Audio(src);BGM.dataset.src=src;BGM.loop=true;BGM.preload='none';
